@@ -1,0 +1,52 @@
+I have a index.php program where a nav bar contents Home, Master, Transaction and
+Report menu. Master tab contents Department, Designation, State, City, Location and
+Employee options. I would like to click on Department option and open a new php 
+program which allow department data entry screen. where deptCode auto generate which 
+begins with 'dept001' and so on. deptName constraint not null. also add a button
+labled Save to save the record. form also display list of all records present in 
+department table. in mysql under employee database we have a table named department.
+department form also used CSS for attractive design. form also navigate same screen
+below navbar.
+
+I have a index.php program where a nav bar contents Home, Master, Transaction and
+Report menu. Master tab contents Department, Designation, State, City, Location and
+Employee options. I would like to click on City option and open a new php 
+program and redirect the save screen below nav bar which allow city data entry screen. 
+which contents Select State option all state pick from state1 table then cityCode 
+auto generate which begins with 'city001' and so on. cityName constraint not null. 
+also add a button labled Save to save the record. form also display list of all 
+records present in city table. in mysql under employee database we have a table named 
+city. city form also used CSS for attractive design. form also navigate same screen
+below navbar.
+
+I have a index.php program where a nav bar contents Home, Master, Transaction and
+Report menu. Master tab contents Department, Designation, State, City, Location and
+Employee options. I would like to click on Location option and open a new php 
+program and redirect the same screen below nav bar which allow Location Data Entry 
+Screen. which contents Select State option all state pick from state1 table, when I
+select state then shows Select City Option which contents selected city based on selected 
+state from city table then locationCode auto generated which begins with 'loc001' and so on. 
+locationName constraint not null. also add a button labled Save to save the record. 
+form also display list of all records present in location table, but location table
+content state code and city code and we want to dispaly name of state and name of
+city from resepective table state1 and city in mysql under employee database we 
+have a table named location. location form also used CSS for attractive design. 
+form also navigate same screen below navbar. please write code on two files one is index.php 
+and second is location.php.
+
+I have a index.php file where a nav bar contents Home, Master, Transaction and
+Report menu. Under Master tab there is a option Employee. When I clicked on 
+Employee option i would like to design an attactive Employee Data Entry Form
+where Employee Code is auto generated, Employee name typed by user, Select Department
+drop down list collect data from department table, Select Designation drop down list
+collect data from designation table, Select State drop down list collect data 
+from state1 table, Select City drop down list collect data from city table where 
+city is filter based on state select, Select Location drop down list collect
+data from location1 table where location also filter as par state and city 
+selected, Address typed by user, mobile number typed by user but with validation
+check, email id typed by user with validation check, date of birth select by user,
+date of joining select by user, date of retirement display automatically 
+as 60 year, basic salary typed by user. finally a save button required to save data
+into emp table. also show list of all records from emp table with action button 
+edit and delete. write only two programs one index.php and second employee.php.
+

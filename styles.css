@@ -1,0 +1,48 @@
+.location-form {
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  width: 600px;
+  margin: auto;
+}
+
+.location-form h2 {
+  text-align: center;
+  color: #333;
+}
+
+.location-form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.location-form input, .location-form select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.location-form button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.location-form table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+.location-form th, .location-form td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
